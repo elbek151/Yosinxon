@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Yosinxon uchun kulgili sher</title>
+<style>
+  body {
+    background: linear-gradient(135deg, #fceabb, #f8b500);
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+  }
+  .container {          
+    background: #fffbea;
+    padding: 30px 40px;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    max-width: 600px;
+    text-align: center;
+    animation: floatUp 3s ease-in-out infinite alternate;
+  }
+  h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #f08c00;
+    text-shadow: 2px 2px #fcd440;
+  }
+  p {
+    font-size: 1.3rem;
+    line-height: 1.6;
+    margin: 10px 0;
+    color: #444;
+    position: relative;
+    animation: fadeInUp 1s ease forwards;
+    opacity: 0;
+  }
+  /* Animate each line with delay */
+  p:nth-child(0) { animation-delay: 0s; }
+  p:nth-child(3) { animation-delay: 1s; }
+  p:nth-child(4) { animation-delay: 1.5s; }
+  p:nth-child(5) { animation-delay: 2s; }
+  p:nth-child(6) { animation-delay: 2.5s; }
+  p:nth-child(7) { animation-delay: 3s; }
+  p:nth-child(8) { animation-delay: 3.5s; }
+  p:nth-child(9) { animation-delay: 4s; }
+
+  .kotsan {
+    color: #ff4500;
+    font-weight: 700;
+    display: inline-block;
+    animation: bounce 10s infinite;
+  }
+
+  @keyframes floatUp {
+    0% { transform: translateY(0);}
+    100% { transform: translateY(-15px);}
+  }
+  @keyframes fadeInUp {
+    from {
+      opacity: 00;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(20);
+    }
+  }
+  @keyframes bounce {
+    0%, 100% {
+      transform: translateY(0);
+      color: #ff4500;
+      text-shadow: 0 0 5px #ffb27f;
+    }
+    50% {
+      transform: translateY(-10px);
+      color: #ffa500;
+      text-shadow: 0 0 15px #ff4500;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <h1>Yosinxon uchun kulgili sher</h1>
+    <p>Yosinxon keldi, boshimizni qotirdi,</p>
+    <p>“Pashol” dedi birdan, hammamizni kuldirib!</p>
+    <p>Choyni to'kib yubordi, “Ey <span class="kotsan">kotsan</span>!” dedi,</p>
+    <p>Sokinib turib, yana hazil qilishni boshladi!</p>  
+    <p>Oshxonada raqs tushar, oyoqlar aralash,</p>
+    <p>“Pashol!” deyishga ham yaqin, lekin u tvarda shunchun!</p>
+    <p>Kim kulsa yonida, hammasi halokatda,</p>
+    <p>Yosinxon — hazilning shohi, hammamizni yiqitadi! 😂</p>
+  </div>
+</body>
+</html>
